@@ -1,0 +1,10 @@
+Welcome to the PiTranslator wiki!
+
+Please do the following commands in raspberry Pi command window
+1. audo apt-get update
+2. sudo apt-get install flac
+3. sudo apt-get install python-requests
+4. sudo apt-get install python-pycurl
+5. sudo apt-get install git python-pip
+
+6. sudo pip install gTTS
