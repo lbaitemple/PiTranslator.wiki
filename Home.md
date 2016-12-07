@@ -18,3 +18,6 @@ Please do the following commands in raspberry Pi command window
 5. sudo apt-get install git python-pip
 
 6. sudo pip install gTTS
+
+
+language code is at: https://ctrlq.org/code/19899-google-translate-languages
