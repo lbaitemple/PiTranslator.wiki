@@ -6,7 +6,7 @@ Please do the following commands in raspberry Pi command window
 1. audo apt-get update
 
 
-2. sudo apt-get install flac mplayer
+2. sudo apt-get install flac mplayer sox
 
 
 3. sudo apt-get install python-requests
