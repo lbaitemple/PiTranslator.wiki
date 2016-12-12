@@ -1,7 +1,7 @@
 Welcome to the PiTranslator wiki!
 
-Please do the following commands in raspberry Pi command window
 
+Please do the following commands in raspberry Pi command window
 
 1. audo apt-get update
 
@@ -21,3 +21,7 @@ Please do the following commands in raspberry Pi command window
 
 
 language code is at: https://ctrlq.org/code/19899-google-translate-languages
+
+Get codes from console google developer and revise line 21
+
+Get secret code from Microsoft bing translate and revise the lines 62 and 63
