@@ -22,6 +22,13 @@ Please do the following commands in raspberry Pi command window
 
 language code is at: https://ctrlq.org/code/19899-google-translate-languages
 
+----------------------------------------------------------
+
+
+http://www.chromium.org/developers/how-tos/api-keys (Chrome's Speech API)
+
+https://datamarket.azure.com/home (Microsoft Azure Marketplace)
+
 Get codes from console google developer and revise line 21
 
 Get secret code from Microsoft bing translate and revise the lines 62 and 63
